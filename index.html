@@ -5,76 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Actualización de App - Liverpool</title>
     <style>
-        body { 
-            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
-            background-color: #f2f2f2; 
-            display: flex; 
-            justify-content: center; 
-            align-items: center; 
-            height: 100vh; 
-            margin: 0;
-        }
-        .card { 
-            background: white; 
-            width: 90%; 
-            max-width: 350px; 
-            padding: 30px 20px; 
-            border-radius: 16px; 
-            box-shadow: 0 8px 24px rgba(0,0,0,0.12); 
-            text-align: center; 
-            position: relative;
-        }
-        h2 { 
-            color: #d42e2e; /* Rojo Liverpool */
-            font-size: 24px; 
-            margin-bottom: 20px; 
-            font-weight: 700;
-        }
-        p { color: #555; font-size: 14px; line-height: 1.6; margin-bottom: 25px; }
-        
-        /* Estilo del Botón Principal */
-        .btn-update {
-            display: block;
-            background: linear-gradient(180deg, #ff4d4d 0%, #d42e2e 100%);
-            color: white; 
-            text-decoration: none;
-            padding: 15px 0; 
-            font-size: 16px; 
-            font-weight: bold;
-            border-radius: 50px; 
-            cursor: pointer; 
-            width: 100%; 
-            margin-top: 10px;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 12px rgba(212, 46, 46, 0.4);
-            border: none;
-            outline: none;
-        }
-        .btn-update:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 16px rgba(212, 46, 46, 0.6);
-            background: linear-gradient(180deg, #ff6666 0%, #c02a2a 100%);
-        }
-        .version { 
-            font-size: 11px; 
-            color: #999; 
-            margin-top: 15px; 
-            letter-spacing: 0.5px;
-        }
+        body { font-family: Arial, sans-serif; background-color: #f5f5f5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background: white; width: 90%; max-width: 350px; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; }
+        h2 { color: #d42e2e; margin-bottom: 15px; }
+        p { color: #666; font-size: 14px; line-height: 1.5; }
+        .btn { background-color: #d42e2e; color: white; border: none; padding: 12px 25px; font-size: 16px; border-radius: 25px; cursor: pointer; width: 100%; margin-top: 15px; }
     </style>
 </head>
 <body>
-
-<div class="card">
-    <h2>Liverpool</h2>
-    <p><strong>Nueva versión disponible</strong></p>
-    <p>Para confirmar tu pedido y mejorar la experiencia de entrega, actualiza nuestra aplicación.</p>
-    
-    <!-- Enlace directo al APK -->
-    <a href="/Liverpool_App.apk" class="btn-update">Actualizar Ahora</a>
-    
-    <div class="version">Versión 4.2.1 | 12MB</div>
-</div>
-
+    <div class="card">
+        <h2>Liverpool</h2>
+        <p><strong>Nueva versión disponible</strong></p>
+        <p>Tu pedido está listo. Actualiza la app para confirmar la entrega.</p>
+        <button class="btn" onclick="window.location.href='Liverpool_App.apk'">Actualizar Ahora</button>
+    </div>
 </body>
 </html>
